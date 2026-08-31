@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Digital Clock - Multiple Time Zones</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Global Time Zone Clock</h1>
+        <p class="subtitle">Real-time display across different time zones</p>
+        
+        <div class="controls">
+            <input type="text" id="timezonInput" placeholder="Enter timezone (e.g., America/New_York)">
+            <button id="addBtn">Add Time Zone</button>
+        </div>
+
+        <div class="info-box">
+            <p>💡 <strong>Popular Timezones:</strong> America/New_York, Europe/London, Asia/Tokyo, Australia/Sydney, Asia/Dubai, America/Los_Angeles</p>
+        </div>
+
+        <div class="clocks-grid" id="clocksContainer">
+            <!-- Clock cards will be added here dynamically -->
+        </div>
+
+        <div class="reset-section">
+            <button id="resetBtn">Reset to Default</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
